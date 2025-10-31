@@ -83,7 +83,7 @@
             this.lblResults.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblResults.Location = new System.Drawing.Point(25, 176);
             this.lblResults.Name = "lblResults";
-            this.lblResults.Size = new System.Drawing.Size(310, 157);
+            this.lblResults.Size = new System.Drawing.Size(310, 103);
             this.lblResults.TabIndex = 4;
             this.lblResults.Text = "Results: ";
             // 
@@ -91,7 +91,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(371, 355);
+            this.ClientSize = new System.Drawing.Size(371, 304);
             this.Controls.Add(this.lblResults);
             this.Controls.Add(this.btnSubmit);
             this.Controls.Add(this.chkStarTrek);
